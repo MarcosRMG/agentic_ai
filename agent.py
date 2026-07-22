@@ -29,6 +29,6 @@ response = client.chat.completions.create(
 )
 
 text_respnse = response.choices[0].message.content
-print(text_response)
+print(text_respnse)
 
 
